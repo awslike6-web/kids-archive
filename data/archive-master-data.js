@@ -32,6 +32,71 @@ const ARCHIVE_MASTER_DATA = [
     "comments": []
   },
   {
+    "id": "evt_together_school_festival_20261126",
+    "student": "공동",
+    "studentKey": "together",
+    "stage": "초등",
+    "stageName": "초등학교 생활·체험 활동",
+    "year": 2026,
+    "semester": "2학기",
+    "date": "2026-11-26",
+    "category": "학교행사/운동회",
+    "categoryIcon": "🎭",
+    "title": "🎭 2026 서울원신초 학예발표회! 민수·민서의 빛나는 6가지 무대 ✨",
+    "coverImage": "assets/media/together/activities/together_20261126_school_festival_01.jpg",
+    "galleryImages": [
+      "assets/media/together/activities/together_20261126_school_festival_01.jpg",
+      "assets/media/together/activities/together_20261126_school_festival_02.jpg",
+      "assets/media/together/activities/together_20261126_school_festival_03.jpg",
+      "assets/media/together/activities/together_20261126_school_festival_04.jpg",
+      "assets/media/together/activities/together_20261126_school_festival_05.jpg",
+      "assets/media/together/activities/together_20261126_school_festival_06.jpg"
+    ],
+    "description": "민수와 민서가 함께 빛낸 서울원신초등학교 학예발표회! 민서는 가야금·핸드벨·난타·무용 4가지 무대를 멋지게 해냈고, 민수는 우쿨렐레 합주와 빨간 망토 연극 무대로 관객들의 큰 박수를 받았어요. 6편의 무대 풀영상을 구글 포토 앨범에 시간순으로 담았습니다! 🎸🥁🎭✨",
+    "learningPoints": [],
+    "awards": "특별한 날 추억",
+    "likes": 0,
+    "reactions": {
+      "heart": 0,
+      "thumb": 0,
+      "star": 0,
+      "trophy": 0
+    },
+    "comments": []
+  },
+  {
+    "id": "art_together_20261205_christmas_tree",
+    "student": "공동",
+    "studentKey": "together",
+    "stage": "초등",
+    "stageName": "민수 & 민서 합작",
+    "year": 2026,
+    "semester": "2학기",
+    "date": "2026-12-05",
+    "category": "만들기/공예",
+    "categoryIcon": "✂️",
+    "title": "🎄 창가에 반짝이는 우리 집 크리스마스 트리 장식 (실물 & AI 영상)",
+    "coverImage": "assets/media/together/2026_elem/together_20261205_christmas_tree.jpg",
+    "galleryImages": [
+      "assets/media/together/2026_elem/together_20261205_christmas_tree.jpg"
+    ],
+    "description": "어제 민수와 민서가 학교에서 받아온 나뭇가지·솔방울·눈꽃·전구 크리스마스 장식을 창가에 예쁘게 걸어 완성했어요! 따뜻한 불빛과 창밖으로 눈이 내리는 크리스마스 분위기 AI 영상도 함께 담았습니다. 🎄❄️✨",
+    "learningPoints": [
+      "공간 감각 및 입체 조형 구조화 능력 발휘",
+      "다양한 자연물 및 복합 재료를 활용한 소근육 응용력",
+      "공동만의 독창적인 예술적 상상력과 미적 탐구"
+    ],
+    "awards": "가족 갤러리 명예의 전당 등록",
+    "likes": 0,
+    "reactions": {
+      "heart": 0,
+      "thumb": 0,
+      "star": 0,
+      "trophy": 0
+    },
+    "comments": []
+  },
+  {
     "id": "art_minseo_20261118_lego_owl",
     "student": "민서",
     "studentKey": "minseo",
@@ -1744,39 +1809,6 @@ const ARCHIVE_MASTER_DATA = [
       "민서만의 독창적인 예술적 상상력과 미적 탐구"
     ],
     "awards": "가족 갤러리 명예의 전당 등록",
-    "likes": 0,
-    "reactions": {
-      "heart": 0,
-      "thumb": 0,
-      "star": 0,
-      "trophy": 0
-    },
-    "comments": []
-  },
-  {
-    "id": "evt_together_school_festival_20261126",
-    "student": "공동",
-    "studentKey": "together",
-    "stage": "초등",
-    "stageName": "초등학교 생활·체험 활동",
-    "year": 2026,
-    "semester": "2학기",
-    "date": "2026-11-26",
-    "category": "학교행사/운동회",
-    "categoryIcon": "🎭",
-    "title": "🎭 2026 서울원신초 학예발표회! 민수·민서의 빛나는 6가지 무대 ✨",
-    "coverImage": "assets/media/together/activities/together_20261126_school_festival_01.jpg",
-    "galleryImages": [
-      "assets/media/together/activities/together_20261126_school_festival_01.jpg",
-      "assets/media/together/activities/together_20261126_school_festival_02.jpg",
-      "assets/media/together/activities/together_20261126_school_festival_03.jpg",
-      "assets/media/together/activities/together_20261126_school_festival_04.jpg",
-      "assets/media/together/activities/together_20261126_school_festival_05.jpg",
-      "assets/media/together/activities/together_20261126_school_festival_06.jpg"
-    ],
-    "description": "민수와 민서가 함께 빛낸 서울원신초등학교 학예발표회! 민서는 가야금·핸드벨·난타·무용 4가지 무대를 멋지게 해냈고, 민수는 우쿨렐레 합주와 빨간 망토 연극 무대로 관객들의 큰 박수를 받았어요. 6편의 무대 풀영상을 구글 포토 앨범에 시간순으로 담았습니다! 🎸🥁🎭✨",
-    "learningPoints": [],
-    "awards": "특별한 날 추억",
     "likes": 0,
     "reactions": {
       "heart": 0,

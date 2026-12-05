@@ -97,6 +97,37 @@ const ARCHIVE_MASTER_DATA = [
     "comments": []
   },
   {
+    "id": "art_minseo_20261201_heart_island",
+    "student": "민서",
+    "studentKey": "minseo",
+    "stage": "초등",
+    "stageName": "초등학교 1학년",
+    "year": 2026,
+    "semester": "2학기",
+    "date": "2026-12-01",
+    "category": "만들기/공예",
+    "categoryIcon": "✂️",
+    "title": "❤️ 황금 방울이 반짝이는 민서의 하트섬 (실물 & AI 영상)",
+    "coverImage": "assets/media/minseo/2026_elem_1/minseo_20261201_heart_island.jpg",
+    "galleryImages": [
+      "assets/media/minseo/2026_elem_1/minseo_20261201_heart_island.jpg"
+    ],
+    "description": "분홍색 점토로 만든 폭신한 섬 위에 빨간 하트를 올리고, 반짝이는 황금 방울들을 듬뿍 꾸며 완성한 민서의 하트섬 작품입니다! 하트에서 황금빛이 퍼지고 방울들이 딸랑딸랑 춤추는 AI 영상도 함께 감상해 보세요. ❤️🔔✨",
+    "learningPoints": [
+      "다양한 자연물 및 복합 재료를 활용한 소근육 응용력",
+      "민서만의 독창적인 예술적 상상력과 미적 탐구"
+    ],
+    "awards": "가족 갤러리 명예의 전당 등록",
+    "likes": 0,
+    "reactions": {
+      "heart": 0,
+      "thumb": 0,
+      "star": 0,
+      "trophy": 0
+    },
+    "comments": []
+  },
+  {
     "id": "art_minseo_20261118_lego_owl",
     "student": "민서",
     "studentKey": "minseo",

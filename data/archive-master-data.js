@@ -128,6 +128,37 @@ const ARCHIVE_MASTER_DATA = [
     "comments": []
   },
   {
+    "id": "art_minsu_20261201_monster_musicbox",
+    "student": "민수",
+    "studentKey": "minsu",
+    "stage": "초등",
+    "stageName": "초등학교 5학년",
+    "year": 2026,
+    "semester": "2학기",
+    "date": "2026-12-01",
+    "category": "만들기/공예",
+    "categoryIcon": "✂️",
+    "title": "🎵 빙글빙글 도는 민수의 몬스터 오르골 (실물 & AI 영상)",
+    "coverImage": "assets/media/minsu/2026_elem_5/minsu_20261201_monster_musicbox.jpg",
+    "galleryImages": [
+      "assets/media/minsu/2026_elem_5/minsu_20261201_monster_musicbox.jpg"
+    ],
+    "description": "하얀 도자기 오르골 위에 개구쟁이 검은 몬스터가 보드를 타고 빙글빙글 돌아가는 민수의 멋진 도자기 공예 오르골 작품입니다! 오르골 멜로디에 맞춰 몬스터가 살아 움직이며 활짝 웃는 AI 영상도 함께 감상해 보세요. 🎵👾✨",
+    "learningPoints": [
+      "다양한 자연물 및 복합 재료를 활용한 소근육 응용력",
+      "민수만의 독창적인 예술적 상상력과 미적 탐구"
+    ],
+    "awards": "가족 갤러리 명예의 전당 등록",
+    "likes": 0,
+    "reactions": {
+      "heart": 0,
+      "thumb": 0,
+      "star": 0,
+      "trophy": 0
+    },
+    "comments": []
+  },
+  {
     "id": "art_minseo_20261118_lego_owl",
     "student": "민서",
     "studentKey": "minseo",

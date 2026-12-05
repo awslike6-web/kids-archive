@@ -97,6 +97,38 @@ const ARCHIVE_MASTER_DATA = [
     "comments": []
   },
   {
+    "id": "art_minseo_20261202_yellow_star_tree",
+    "student": "민서",
+    "studentKey": "minseo",
+    "stage": "초등",
+    "stageName": "초등학교 1학년",
+    "year": 2026,
+    "semester": "2학기",
+    "date": "2026-12-02",
+    "category": "만들기/공예",
+    "categoryIcon": "✂️",
+    "title": "⭐ 민서의 노란별 크리스마스 트리 (실물 & AI 변신 영상)",
+    "coverImage": "assets/media/minseo/2026_elem_1/minseo_20261202_yellow_star_tree.jpg",
+    "galleryImages": [
+      "assets/media/minseo/2026_elem_1/minseo_20261202_yellow_star_tree.jpg"
+    ],
+    "description": "초록색 트리 꼭대기에 노란 별을 예쁘게 만들어 올리고 눈사람과 황금 방울로 꾸민 민서의 크리스마스 트리 작품입니다! 눈 내리는 숲속의 반짝이는 진짜 대형 트리로 마법처럼 변신하는 AI 영상도 함께 감상해 보세요. ⭐🎄❄️✨",
+    "learningPoints": [
+      "공간 감각 및 입체 조형 구조화 능력 발휘",
+      "다양한 자연물 및 복합 재료를 활용한 소근육 응용력",
+      "민서만의 독창적인 예술적 상상력과 미적 탐구"
+    ],
+    "awards": "가족 갤러리 명예의 전당 등록",
+    "likes": 0,
+    "reactions": {
+      "heart": 0,
+      "thumb": 0,
+      "star": 0,
+      "trophy": 0
+    },
+    "comments": []
+  },
+  {
     "id": "art_minseo_20261201_heart_island",
     "student": "민서",
     "studentKey": "minseo",

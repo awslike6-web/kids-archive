@@ -68,6 +68,38 @@ const ARCHIVE_MASTER_DATA = [
     "comments": []
   },
   {
+    "id": "art_minsu_20261222_lego_tree",
+    "student": "민수",
+    "studentKey": "minsu",
+    "stage": "초등",
+    "stageName": "초등학교 5학년",
+    "year": 2026,
+    "semester": "2학기",
+    "date": "2026-12-22",
+    "category": "만들기/공예",
+    "categoryIcon": "✂️",
+    "title": "🎄 금빛 눈꽃이 반짝이는 민수의 레고 크리스마스 트리",
+    "coverImage": "assets/media/minsu/2026_elem_5/minsu_20261222_lego_tree.jpg",
+    "galleryImages": [
+      "assets/media/minsu/2026_elem_5/minsu_20261222_lego_tree.jpg"
+    ],
+    "description": "민수가 레고 블록으로 완성한 크리스마스 트리예요! 꼭대기에는 금빛 눈꽃과 빨간 리본을 달고, 노란 줄과 방울, 별, 눈꽃 장식을 빙 둘러 꾸몄습니다. 🎄✨",
+    "learningPoints": [
+      "공간 감각 및 입체 조형 구조화 능력 발휘",
+      "다양한 자연물 및 복합 재료를 활용한 소근육 응용력",
+      "민수만의 독창적인 예술적 상상력과 미적 탐구"
+    ],
+    "awards": "가족 갤러리 명예의 전당 등록",
+    "likes": 0,
+    "reactions": {
+      "heart": 0,
+      "thumb": 0,
+      "star": 0,
+      "trophy": 0
+    },
+    "comments": []
+  },
+  {
     "id": "art_minsu_20261215_scroll",
     "student": "민수",
     "studentKey": "minsu",

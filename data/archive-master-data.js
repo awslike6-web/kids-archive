@@ -36,6 +36,38 @@ const ARCHIVE_MASTER_DATA = [
     "comments": []
   },
   {
+    "id": "art_together_20261223_tree_musicbox",
+    "student": "공동",
+    "studentKey": "together",
+    "stage": "초등",
+    "stageName": "민수 & 민서 합작",
+    "year": 2026,
+    "semester": "2학기",
+    "date": "2026-12-23",
+    "category": "만들기/공예",
+    "categoryIcon": "✂️",
+    "title": "🎄 오빠가 만들어 하나씩 나눠 가진 크리스마스 트리 오르골 (실물 & 영상)",
+    "coverImage": "assets/media/together/2026_elem/together_20261223_tree_musicbox.jpg",
+    "galleryImages": [
+      "assets/media/together/2026_elem/together_20261223_tree_musicbox.jpg"
+    ],
+    "description": "민수가 크리스마스 트리 오르골을 두 개 만들어서 하나는 동생 민서에게 선물했어요! 노란 언덕에 하얀 눈과 반짝이 보석, 빨간 코 사슴을 꾸미고, 눈 덮인 트리에는 알록달록 방울을 달았습니다. 🎄🎁",
+    "learningPoints": [
+      "공간 감각 및 입체 조형 구조화 능력 발휘",
+      "다양한 자연물 및 복합 재료를 활용한 소근육 응용력",
+      "공동만의 독창적인 예술적 상상력과 미적 탐구"
+    ],
+    "awards": "가족 갤러리 명예의 전당 등록",
+    "likes": 0,
+    "reactions": {
+      "heart": 0,
+      "thumb": 0,
+      "star": 0,
+      "trophy": 0
+    },
+    "comments": []
+  },
+  {
     "id": "art_minsu_20261215_scroll",
     "student": "민수",
     "studentKey": "minsu",

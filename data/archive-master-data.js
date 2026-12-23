@@ -100,6 +100,37 @@ const ARCHIVE_MASTER_DATA = [
     "comments": []
   },
   {
+    "id": "art_minseo_20261222_star_light",
+    "student": "민서",
+    "studentKey": "minseo",
+    "stage": "초등",
+    "stageName": "초등학교 1학년",
+    "year": 2026,
+    "semester": "2학기",
+    "date": "2026-12-22",
+    "category": "만들기/공예",
+    "categoryIcon": "✂️",
+    "title": "⭐ 불빛이 켜지는 보랏빛 나무 별 장식",
+    "coverImage": "assets/media/minseo/2026_elem_1/minseo_20261222_star_light.jpg",
+    "galleryImages": [
+      "assets/media/minseo/2026_elem_1/minseo_20261222_star_light.jpg"
+    ],
+    "description": "파랑, 보라, 분홍으로 색칠한 나무 별 장식이에요! 가운데에 노란 불이 켜지면 별 무늬가 따뜻하게 빛나요. 벽에 걸어 두니 방 안에 별이 뜬 것 같아요. ⭐💜",
+    "learningPoints": [
+      "다양한 자연물 및 복합 재료를 활용한 소근육 응용력",
+      "민서만의 독창적인 예술적 상상력과 미적 탐구"
+    ],
+    "awards": "가족 갤러리 명예의 전당 등록",
+    "likes": 0,
+    "reactions": {
+      "heart": 0,
+      "thumb": 0,
+      "star": 0,
+      "trophy": 0
+    },
+    "comments": []
+  },
+  {
     "id": "art_minsu_20261215_scroll",
     "student": "민수",
     "studentKey": "minsu",

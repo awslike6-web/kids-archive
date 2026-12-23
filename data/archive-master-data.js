@@ -68,6 +68,37 @@ const ARCHIVE_MASTER_DATA = [
     "comments": []
   },
   {
+    "id": "art_minsu_20261223_flower_dome",
+    "student": "민수",
+    "studentKey": "minsu",
+    "stage": "초등",
+    "stageName": "초등학교 5학년",
+    "year": 2026,
+    "semester": "2학기",
+    "date": "2026-12-23",
+    "category": "만들기/공예",
+    "categoryIcon": "✂️",
+    "title": "💙 파란 꽃과 불빛을 담은 민수의 크리스마스 유리 돔 무드등",
+    "coverImage": "assets/media/minsu/2026_elem_5/minsu_20261223_flower_dome.jpg",
+    "galleryImages": [
+      "assets/media/minsu/2026_elem_5/minsu_20261223_flower_dome.jpg"
+    ],
+    "description": "투명한 유리 돔 안에 파란 꽃과 하얀 꽃, 보송보송한 풀을 담고 작은 전구를 둘러 만든 무드등이에요! 불을 켜면 꽃 사이로 노란 불빛이 반짝이고, 앞에는 은빛 'Merry Christmas' 글자를 붙였습니다. 🎄✨",
+    "learningPoints": [
+      "다양한 자연물 및 복합 재료를 활용한 소근육 응용력",
+      "민수만의 독창적인 예술적 상상력과 미적 탐구"
+    ],
+    "awards": "가족 갤러리 명예의 전당 등록",
+    "likes": 0,
+    "reactions": {
+      "heart": 0,
+      "thumb": 0,
+      "star": 0,
+      "trophy": 0
+    },
+    "comments": []
+  },
+  {
     "id": "art_minsu_20261222_lego_tree",
     "student": "민수",
     "studentKey": "minsu",
